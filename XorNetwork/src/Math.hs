@@ -1,6 +1,7 @@
 module Math
-  (
-
+  ( sigmoid
+  , sigmoid'
+  , dot
   ) where
 
 import Types

@@ -5,7 +5,7 @@ module Types
 ) where
 
 data Neuron =
-  { weight :: [Double]
+  { weights :: [Double]
   , bias   :: Double
   } deriving Show
 
