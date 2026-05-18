@@ -4,6 +4,9 @@ module Forward
   , forward
   ) where
 
+import Math
+import Types
+
 neuronOutput :: Neuron -> [Double] -> Double
 neuronOutput neuron inputs = sigmoid (dot (weights neuron) inputs + bias neuron)
 
