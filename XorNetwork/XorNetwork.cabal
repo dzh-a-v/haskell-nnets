@@ -40,6 +40,7 @@ library
   ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints
   build-depends:
       base >=4.7 && <5
+    , random
   default-language: Haskell2010
 
 executable XorNetwork-exe
@@ -54,6 +55,7 @@ executable XorNetwork-exe
   build-depends:
       XorNetwork
     , base >=4.7 && <5
+    , random
   default-language: Haskell2010
 
 test-suite XorNetwork-test
@@ -69,4 +71,5 @@ test-suite XorNetwork-test
   build-depends:
       XorNetwork
     , base >=4.7 && <5
+    , random
   default-language: Haskell2010
