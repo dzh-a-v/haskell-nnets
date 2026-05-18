@@ -25,7 +25,12 @@ source-repository head
 
 library
   exposed-modules:
-      Lib
+      Dataset
+      Forward
+      Loss
+      Math
+      Training
+      Types
   other-modules:
       Paths_XorNetwork
   autogen-modules:
