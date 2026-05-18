@@ -13,4 +13,4 @@ sigmoid' :: Double -> Double
 sigmoid' a = a * (1 - a)
 
 dot :: [Double] -> [Double] -> Double
-dot xs yz = sum (zipWith (*) xs ys)
+dot xs ys = sum (zipWith (*) xs ys)
